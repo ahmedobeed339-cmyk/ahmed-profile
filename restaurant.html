@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="قائمة مطعم سُفرة اليمني، من المندي والفحسة إلى خبز التنور.">
+    <title>سُفرة | المطبخ اليمني</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="restaurant" id="top">
+
+    <header class="menu-header">
+        <div class="menu-shell">
+            <a class="wordmark" href="#top">سُفرة</a>
+
+            <nav class="food-nav" aria-label="أقسام قائمة الطعام">
+                <a href="#chicken">الدجاج</a>
+                <a href="#meat">اللحوم</a>
+                <a href="#rice">الأرز</a>
+                <a href="#saltah">السلتة</a>
+                <a href="#fahsah">الفحسة</a>
+                <a href="#bread">الخبز</a>
+                <a href="#drinks">المشروبات</a>
+            </nav>
+
+            <a class="back-link" href="index.html#work">العودة للمعرض</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="cover" aria-labelledby="restaurant-name">
+            <div class="container cover-inner">
+                <div class="cover-title">
+                    <p>المطبخ اليمني</p>
+                    <h1 id="restaurant-name">سُفرة</h1>
+                </div>
+
+                <div class="cover-note">
+                    <h2>من التنّور إلى المائدة</h2>
+                    <p>
+                        خبز ملوّح يُفرد طبقة فوق طبقة، وفحسة تُقدّم في المدرة،
+                        ومندي يكتمل بطبق صغير من السحاوق.
+                    </p>
+                    <a href="#menu">تصفّح قائمة الطعام ↓</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container section" id="menu">
+            <div class="menu-heading">
+                <h2>قائمة الطعام</h2>
+                <p>أسعار تجريبية بالريال اليمني</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <section class="menu-section" id="chicken">
+                    <h3 id="chicken-title">أطباق الدجاج</h3>
+                    <table aria-labelledby="chicken-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">دجاج مندي<span class="dish-note">نصف دجاجة مع أرز المندي والسحاوق.</span></th><td>2,800</td></tr>
+                            <tr><th scope="row">دجاج مشوي على الفحم<span class="dish-note">نصف دجاجة بتتبيلة الليمون والثوم.</span></th><td>3,000</td></tr>
+                            <tr><th scope="row">دجاج مظبي<span class="dish-note">دجاج محمّر على الحجر مع أرز بسمتي.</span></th><td>3,200</td></tr>
+                            <tr><th scope="row">دجاج حنيذ<span class="dish-note">دجاج مطهو ببطء يُقدّم مع المرق.</span></th><td>3,100</td></tr>
+                            <tr><th scope="row">شيش دجاج<span class="dish-note">أسياخ دجاج مع فلفل مشوي وخبز.</span></th><td>2,600</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="menu-section" id="meat">
+                    <h3 id="meat-title">أطباق اللحوم</h3>
+                    <table aria-labelledby="meat-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">مندي لحم<span class="dish-note">لحم ضأن مع الأرز والمرق.</span></th><td>5,500</td></tr>
+                            <tr><th scope="row">حنيذ لحم<span class="dish-note">لحم مطهو على مهل حتى يطرى.</span></th><td>5,800</td></tr>
+                            <tr><th scope="row">مقلقل لحم<span class="dish-note">قطع لحم صغيرة مع البصل والطماطم والفلفل.</span></th><td>3,800</td></tr>
+                            <tr><th scope="row">كباب على الفحم<span class="dish-note">أسياخ كباب مع بصل مشوي وملوّح.</span></th><td>3,500</td></tr>
+                            <tr><th scope="row">ريش ضأن مشوية<span class="dish-note">ريش متبّلة مع الليمون والسحاوق.</span></th><td>5,200</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="menu-section" id="rice">
+                    <h3 id="rice-title">أنواع الأرز</h3>
+                    <table aria-labelledby="rice-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">أرز مندي<span class="dish-note">بسمتي مطهو بالمرق وبهارات المندي.</span></th><td>900</td></tr>
+                            <tr><th scope="row">أرز زربيان<span class="dish-note">أرز متبّل مع البطاطس والبصل المحمّر.</span></th><td>1,200</td></tr>
+                            <tr><th scope="row">أرز كبسة<span class="dish-note">بالطماطم واللومي والبهارات.</span></th><td>1,000</td></tr>
+                            <tr><th scope="row">أرز أبيض<span class="dish-note">بسمتي سادة يناسب المرق.</span></th><td>700</td></tr>
+                            <tr><th scope="row">أرز بالخضار<span class="dish-note">مع الجزر والبازلاء والفلفل.</span></th><td>950</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="menu-section" id="saltah">
+                    <h3 id="saltah-title">السلتة</h3>
+                    <table aria-labelledby="saltah-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">سلتة صنعانية<span class="dish-note">مرق ساخن بالحلبة والسحاوق.</span></th><td>1,300</td></tr>
+                            <tr><th scope="row">سلتة خضار<span class="dish-note">بالكوسا والبطاطس والجزر.</span></th><td>1,200</td></tr>
+                            <tr><th scope="row">سلتة بالبيض<span class="dish-note">بيض مع الخضار والمرق والحلبة.</span></th><td>1,500</td></tr>
+                            <tr><th scope="row">سلتة باللحم<span class="dish-note">بقطع اللحم الصغيرة والسحاوق الأخضر.</span></th><td>1,900</td></tr>
+                            <tr><th scope="row">سلتة سُفرة<span class="dish-note">سلتة باللحم والبيض، معها ملوّح صغير.</span></th><td>2,300</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="menu-section" id="fahsah">
+                    <h3 id="fahsah-title">الفحسة</h3>
+                    <table aria-labelledby="fahsah-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">فحسة لحم<span class="dish-note">لحم مفتّت في المرق مع الحلبة.</span></th><td>2,500</td></tr>
+                            <tr><th scope="row">فحسة ضأن<span class="dish-note">لحم ضأن مطهو ببطء في المدرة.</span></th><td>2,900</td></tr>
+                            <tr><th scope="row">فحسة بالسمن البلدي<span class="dish-note">فحسة لحم مع لمسة سمن عند التقديم.</span></th><td>2,800</td></tr>
+                            <tr><th scope="row">فحسة حارّة<span class="dish-note">مع الفلفل الأخضر والسحاوق الحار.</span></th><td>2,600</td></tr>
+                            <tr><th scope="row">فحسة للمشاركة<span class="dish-note">مدرة كبيرة مع رغيفَي ملوّح.</span></th><td>4,500</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="menu-section" id="bread">
+                    <h3 id="bread-title">خبز التنّور</h3>
+                    <table aria-labelledby="bread-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">ملوّح عادي<span class="dish-note">رغيف مورّق يناسب السلتة والفحسة.</span></th><td>300</td></tr>
+                            <tr><th scope="row">ملوّح بالسمن<span class="dish-note">طبقات رقيقة مدهونة بالسمن البلدي.</span></th><td>450</td></tr>
+                            <tr><th scope="row">تميس سادة<span class="dish-note">رغيف ساخن بحواف مقرمشة.</span></th><td>250</td></tr>
+                            <tr><th scope="row">تميس بالسمسم<span class="dish-note">رغيف تنّور مغطّى بالسمسم المحمّص.</span></th><td>350</td></tr>
+                            <tr><th scope="row">خبز طاوة<span class="dish-note">خبز طري يُحمّر على الطاوة.</span></th><td>250</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="menu-section" id="drinks">
+                    <h3 id="drinks-title">المشروبات</h3>
+                    <table aria-labelledby="drinks-title">
+                        <thead>
+                            <tr><th scope="col">الصنف</th><th scope="col">السعر</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">شاي عدني<span class="dish-note">شاي بالحليب والهيل.</span></th><td>400</td></tr>
+                            <tr><th scope="row">قشر يمني<span class="dish-note">قشر البن مع الزنجبيل.</span></th><td>350</td></tr>
+                            <tr><th scope="row">بن يمني<span class="dish-note">فنجان قهوة ساخنة.</span></th><td>500</td></tr>
+                            <tr><th scope="row">ليمون بالنعناع<span class="dish-note">عصير ليمون طازج وأوراق نعناع.</span></th><td>700</td></tr>
+                            <tr><th scope="row">عصير مانجو<span class="dish-note">يُقدّم باردًا مع الثلج حسب الطلب.</span></th><td>900</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <a href="index.html#work">معرض أعمال  </a>
+            <a href="#top">العودة إلى أعلى القائمة ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
